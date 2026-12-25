@@ -18,7 +18,7 @@
   };
   const SCENES = [
     { name: 'ОПЕНСПЕЙС', n: 14, step: 106, speed: 62, gap0: 106, gap1: 98, kinds: [1], mail: [] },
-    { name: 'КУХНЯ', n: 15, step: 108, speed: 68, gap0: 100, gap1: 95, kinds: [2, 2, 1], mail: [3, 7, 11] },
+    { name: 'КУХ', n: 15, step: 108, speed: 68, gap0: 100, gap1: 95, kinds: [2, 2, 1], mail: [3, 7, 11] },
     { name: 'КОРПОРАТИВ', n: 16, step: 112, speed: 74, gap0: 98, gap1: 92, kinds: [3, 4], mail: [5, 10] },
   ];
 

@@ -14,32 +14,23 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main id="stage">
   <canvas id="c" role="img" aria-label="Игра: нажимай на экран, чтобы Серёга подпрыгивал и пролетал между препятствиями"></canvas>
   <section id="gift" hidden aria-live="polite">
     <h1>Серёга,<br>с Новым годом!</h1>
-    <div id="ok" hidden>
-      <p class="lead">Успел до курантов! Держи подарок:</p>
-      <div class="code"><span id="code"></span><button id="copy" type="button">Скопировать</button></div>
-      <p class="how">Введи код на ozon.ru в разделе «Коды и сертификаты» до <b id="until"></b></p>
-      <a id="full" target="_blank" rel="noopener"><img id="cert" alt="Подарочный сертификат Ozon"></a>
-      <a id="pdf" class="btn main" download="Сертификат Ozon.pdf">Скачать PDF</a>
-    </div>
-    <div id="bad" hidden>
-      <p class="lead" id="why"></p>
-      <button id="retry" class="btn main" type="button">Попробовать ещё раз</button>
-    </div>
-    <p class="lead" id="wait">Открываем…</p>
+    <p class="lead">Успел до курантов!<br>Подарок под ёлкой:</p>
+    <img id="cert" src="gift.jpg" width="540" height="763" alt="Подарочный сертификат, размыт">
+    <button id="pdf" class="btn" type="button" disabled>Скачать PDF<small>Серёга уже скачал</small></button>
     <button id="again" class="btn" type="button">Сыграть ещё раз</button>
   </section>
   <noscript><p class="lead">Для игры нужен включённый JavaScript.</p></noscript>
 </main>
-<script src="atlas.js"></script>
-<script src="logic.js"></script>
-<script src="gift.js"></script>
-<script src="game.js"></script>
+<script src="atlas.js?v=2"></script>
+<script src="logic.js?v=2"></script>
+<script src="gift.js?v=2"></script>
+<script src="game.js?v=2"></script>
 </body>
 </html>

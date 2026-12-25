@@ -115,7 +115,7 @@
       if (e.e === 'hit') { sfx.hit(); shake = calm ? 0 : .3; freeze = .07; bubble = { t: 0, s: OUCH[ouch++ % OUCH.length] }; if (navigator.vibrate) try { navigator.vibrate(60); } catch (q) {} for (let i = 0; i < 12; i++) parts.push(pt(PX, OY + st.y, (Math.random() - .5) * 200, -Math.random() * 160, .6, pick(['#ffffff', '#ffd35a', '#ff6a5c']), 3)); }
       if (e.e === 'dead') { sfx.dead(); deadScene = st.scene; fails[deadScene] = (fails[deadScene] || 0) + 1; playing = false; setMode('over'); }
       if (e.e === 'scene') { sfx.scene(); banner = { t: 0, i: e.i }; }
-      if (e.e === 'win') { store.set('serega-win', '1'); playing = false; Gift.warm(); setMode('final'); fin = { x: st.x, tree: st.x - PX + W + 70, bells: 0, ready: false, open: 0, gy: -60, gv: 0 }; }
+      if (e.e === 'win') { store.set('serega-win', '1'); playing = false; setMode('final'); fin = { x: st.x, tree: st.x - PX + W + 70, bells: 0, ready: false, open: 0, gy: -60, gv: 0 }; }
     }
   }
 
@@ -185,7 +185,7 @@
         column(k.b, x - k.bw / 2, by + k.bch, OY + PH - by - k.bch, false); spr(k.b + 'c', x - k.bcap / 2, by);
       }
       lv.items.forEach((it, i) => { const x = it.x - camX; if (st.got[i] || x < -10 || x > W + 10 || mode === 'final') return; spr('mandarin', x - 6, OY + it.y - 7 + Math.round(Math.sin(T * 4 + i) * 2)); });
-      for (const m of lv.mails) { const p = L.mailPos(m, st), x = p.x - camX; if (x < -20 || x > W + 20 || mode === 'final') continue; spr('env' + (Math.floor(T * 8) % 2), x - 12, OY + p.y - 9); }
+      for (const m of lv.mails) { const p = L.mailPos(m, st), x = p.x - camX; if (x < -20 || x > W + 20 || mode === 'final') continue; spr('env' + (Math.floor(T * 8) % 2), x - 17, OY + p.y - 13); }
     }
     if (mode === 'final') { spr('tree', fin.tree - camX - 56, OY + PH - 171); for (let i = 0; i < 7; i++) if ((Math.floor(T * 3) + i) % 3 === 0) rect(fin.tree - camX - 34 + i * 47 % 70, OY + PH - 120 + i * 23 % 96, 2, 2, '#ffffff'); }
   }
@@ -256,6 +256,6 @@
   addEventListener('resize', () => { layout(); if (run) draw(); });
 
   atlas.onload = () => { layout(); go(); document.body.classList.add('ready'); };
-  atlas.src = window.ATLAS_SRC || 'atlas.png';
+  atlas.src = window.ATLAS_SRC || 'atlas.png?v=2';
   if (window.__test) window.__test({ get st() { return st; }, set st(v) { st = v; }, lv, get mode() { return mode; }, get fin() { return fin; }, tapAt, begin, setMode, update, draw, get W() { return W; }, get H() { return H; }, stop() { run = false; }, go, L });
 })();
