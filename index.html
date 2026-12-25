@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Серёга: успеть до курантов</title>
+<meta name="description" content="Пролети новогодний офис до полуночи. В конце ждёт подарок.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d1430">
+<meta property="og:title" content="Серёга: успеть до курантов">
+<meta property="og:description" content="Пролети новогодний офис до полуночи. В конце ждёт подарок.">
+<meta property="og:image" content="https://fedorsure-gif.github.io/serega-office-2027/og.png">
+<meta property="og:type" content="website">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="c" role="img" aria-label="Игра: нажимай на экран, чтобы Серёга подпрыгивал и пролетал между препятствиями"></canvas>
+  <section id="gift" hidden aria-live="polite">
+    <h1>Серёга,<br>с Новым годом!</h1>
+    <div id="ok" hidden>
+      <p class="lead">Успел до курантов! Держи подарок:</p>
+      <div class="code"><span id="code"></span><button id="copy" type="button">Скопировать</button></div>
+      <p class="how">Введи код на ozon.ru в разделе «Коды и сертификаты» до <b id="until"></b></p>
+      <a id="full" target="_blank" rel="noopener"><img id="cert" alt="Подарочный сертификат Ozon"></a>
+      <a id="pdf" class="btn main" download="Сертификат Ozon.pdf">Скачать PDF</a>
+    </div>
+    <div id="bad" hidden>
+      <p class="lead" id="why"></p>
+      <button id="retry" class="btn main" type="button">Попробовать ещё раз</button>
+    </div>
+    <p class="lead" id="wait">Открываем…</p>
+    <button id="again" class="btn" type="button">Сыграть ещё раз</button>
+  </section>
+  <noscript><p class="lead">Для игры нужен включённый JavaScript.</p></noscript>
+</main>
+<script src="atlas.js"></script>
+<script src="logic.js"></script>
+<script src="gift.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
